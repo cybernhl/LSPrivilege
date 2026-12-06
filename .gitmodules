@@ -1,0 +1,9 @@
+[submodule "ref/ghostlock_5.4_xperia"]
+	path = ref/ghostlock_5.4_xperia
+	url = git@github.com:cybernhl/ghostlock_5.4_xperia.git
+[submodule "ref/CVE-2026-43499-OPPO-A5-PBBT30"]
+	path = ref/CVE-2026-43499-OPPO-A5-PBBT30
+	url = git@github.com:WJNKAC/CVE-2026-43499-OPPO-A5-PBBT30.git
+[submodule "ref/ghostlock-oneplus"]
+	path = ref/ghostlock-oneplus
+	url = git@github.com:JoinChang/ghostlock-oneplus.git
